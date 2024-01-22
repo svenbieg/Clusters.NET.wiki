@@ -5,7 +5,7 @@ Clusters.List<T>
 ```
 
 ## Creation
-To create a list You have to specify the item-type.<br>
+To create a List You have to specify the item-type.<br>
 ```
 Clusters.List<int> list; // Integer-list
 Clusters.List<String> list; // String-list
@@ -14,8 +14,9 @@ Clusters.List<String> list; // String-list
 ## Access
 You can access items by position: 
 ```
-int i=list[0]; // Returns the first item in the list
-int i=list.GetAt(0); // Same as above
+int i=list.First; // Returns the first item in the list 
+int i=list[0]; // Same as above
+int i=list.GetAt(0); // ..
 uint len=List.Length; // Returns the number of items in the list
 ```
 
@@ -32,12 +33,12 @@ list.Clear(); // Remove all items
 ### Standard-Enumeration
 ```
 foreach(int i in list)
-    Console.WriteLine(i.ToSting()); // Print items to the screen
+    Console.WriteLine(i.ToSting()); // Print items to screen
 ```
-### Reverse-Iteration
+### Reverse-Enumeration
 ```
 for(var it=list.End(); it.HasCurrent; it.MovePrevious())
-    Console.WriteLine(it.Current.ToSting()); // Print items to the screen
+    Console.WriteLine(it.Current.ToSting()); // Print items to screen in reverse order
 ```
 ### Modifying while enumerating
 ```
