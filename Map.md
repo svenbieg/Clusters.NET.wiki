@@ -8,8 +8,8 @@ Clusters.Map<TKey, TValue>
 ## Creation
 To create a map You need to specify the key- and the value-type.<br>
 ```
-Clusters.Map<int, int> map; // Integer-map with integer-values
-Clusters.Map<String, String> index; // String-map with string-values
+var map=new Clusters.Map<int, int>(); // Integer-map with integer-values
+var map=new Clusters.Map<String, String>(); // String-map with string-values
 ```
 
 ## Access
@@ -45,12 +45,12 @@ map.Clear(); // Remove all items
 foreach(var item in map)
     Console.WriteLine(item.Key+": "item.Value); // Prints every item to screen in correct order
 ```
-### Reverse-Iteration
+### Reverse-Enumeration
 ```
 for(var it=map.End(); it.HasCurrent; it.MovePrevious())
     Console.WriteLine(it.Current.Key+": "it.Current.Value); // Prints every item to screen in reverse order
 ```
-### Modifying while iterating
+### Modifying while enumerating
 ```
 for(var it=map.Begin(); it.HasCurrent; )
     {
