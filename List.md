@@ -7,8 +7,8 @@ Clusters.List<T>
 ## Creation
 To create a List You have to specify the item-type.<br>
 ```
-Clusters.List<int> list; // Integer-list
-Clusters.List<String> list; // String-list
+var list=new Clusters.List<int>(); // Integer-list
+var list=new Clusters.List<String>(); // String-list
 ```
 
 ## Access
