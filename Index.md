@@ -5,10 +5,10 @@ Clusters.Index<T>
 ```
 
 ## Creation
-To create an index You need to specify the item-type.<br>
+To create an Index You need to specify the item-type.<br>
 ```
-Clusters.Index<int> index; // Integer-index
-Clusters.Index<String> index; // String-index
+var index=new Clusters.Index<int>(); // Integer-index
+var index=new Clusters.Index<String>(); // String-index
 ```
 
 ## Access
@@ -42,12 +42,12 @@ index.Clear(); // Remove all items
 foreach(var i in index)
     Console.WriteLine(i.ToString()); // Print items to screen in correct order
 ```
-### Reverse-Iteration
+### Reverse-Enumeration
 ```
 for(var it=index.End(); it.HasCurrent; it.MovePrevious())
     Console.WriteLine(it.Current.ToString()); // Print items to screen in reverse order
 ```
-### Modifying while iterating
+### Modifying while enumerating
 ```
 for(var it=index.Begin(); it.HasCurrent; )
     {
