@@ -24,7 +24,6 @@ uint count=index.Length; // Returns the number of items in the index
 
 ## Modification
 When adding an item it gets inserted at the right position automatically.<br>
-You can overwrite an existing item by using the Set-function:
 ```
 bool added=index.Add(5); // True
 added=index.Add(6); // True
