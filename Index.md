@@ -1,4 +1,4 @@
-The index is used for sorting. Items can be added, removed and looked-up in constant low time.<br>
+The Index is used for sorting. Items can be added, removed and looked-up in constant low time.<br>
 It is comparable to HashSet in the standard-library.
 ```
 Clusters.Index<T>
