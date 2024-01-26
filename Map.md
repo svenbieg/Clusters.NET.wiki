@@ -1,4 +1,4 @@
-The map is an [Index](https://github.com/svenbieg/Clusters.NET/wiki/Index) with key-value-pairs.<br>
+The Map is an [Index](https://github.com/svenbieg/Clusters.NET/wiki/Index) with key-value-pairs.<br>
 Items can be added, removed and looked-up in constant low time.<br>
 It is comparable to the Dictionary in the standard-library.
 ```
