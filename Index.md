@@ -17,8 +17,8 @@ You can access items by position or by look-up:
 int i=index.First; // Returns the first item in the index
 int i=index.GetAt(0); // Same as above
 bool found=index.Contains(5); // Returns if the index contains the number 5
-var it=index.find(5); // Returns an iterator at number 5 if present
-var it=index.find(5, FindFunc.BelowOrEqual); // Returns an iterator at number 5 or below
+var it=index.Find(5); // Returns an iterator at number 5 if present
+var it=index.Find(5, FindFunc.BelowOrEqual); // Returns an iterator at number 5 or below
 uint count=index.Length; // Returns the number of items in the index
 ```
 
