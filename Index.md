@@ -1,19 +1,19 @@
 The Index is used for sorting. Items can be added, removed and looked-up in constant low time.<br>
 It is comparable to HashSet in the standard-library.
-```
+```cs
 Clusters.Index<T>
 ```
 
 ## Creation
 To create an Index You need to specify the item-type.<br>
-```
+```cs
 var index=new Clusters.Index<int>(); // Integer-index
 var index=new Clusters.Index<String>(); // String-index
 ```
 
 ## Access
 You can access items by position or by look-up:
-```
+```cs
 int i=index.First; // Returns the first item in the index
 int i=index.GetAt(0); // Same as above
 bool found=index.Contains(5); // Returns if the index contains the number 5
@@ -24,7 +24,7 @@ uint count=index.Length; // Returns the number of items in the index
 
 ## Modification
 When adding an item it gets inserted at the right position automatically.<br>
-```
+```cs
 bool added=index.Add(5); // True
 added=index.Add(6); // True
 added=index.Add(5); // False - the item has existed already
@@ -37,17 +37,17 @@ index.Clear(); // Remove all items
 
 ## Enumeration
 ### Standard-Enumeration
-```
+```cs
 foreach(var i in index)
     Console.WriteLine(i.ToString()); // Print items to screen in correct order
 ```
 ### Reverse-Enumeration
-```
+```cs
 for(var it=index.End(); it.HasCurrent; it.MovePrevious())
     Console.WriteLine(it.Current.ToString()); // Print items to screen in reverse order
 ```
 ### Modifying while enumerating
-```
+```cs
 for(var it=index.Begin(); it.HasCurrent; )
     {
     if(it.Current%2==0)
