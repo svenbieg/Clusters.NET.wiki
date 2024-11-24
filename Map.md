@@ -48,7 +48,7 @@ foreach(var item in map)
 ### Reverse-Enumeration
 ```cs
 for(var it=map.End(); it.HasCurrent; it.MovePrevious())
-    Console.WriteLine(it.Current.Key+": "it.Current.Value); // Prints every item to screen in reverse order
+    Console.WriteLine(it.Current.Key+": "+it.Current.Value); // Prints every item to screen in reverse order
 ```
 ### Modifying while enumerating
 ```cs
